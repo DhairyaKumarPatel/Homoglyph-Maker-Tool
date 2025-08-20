@@ -1,0 +1,2 @@
+# No additional requirements - uses only Python standard library
+# The tool works with Python 3.6+ and doesn't need any external packages
